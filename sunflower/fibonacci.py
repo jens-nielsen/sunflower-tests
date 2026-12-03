@@ -3,8 +3,15 @@ import typing
 
 def fibonacci(rank):
     rank = int(rank)
-    if not rank in range(6):
-        raise ValueError("fibonacci only works for positive values up to 5")
+    a, b = 0, 1
+    if rank == 0:
+        return a
+    elif rank == 1:
+        return b
+    else:
+        for _ in range(rank-1):
+            c = b + a
+            a = b 
+            b = c
 
-    values = [0, 1, 1, 2, 3, 5]
-    return values[rank]
+        return b
