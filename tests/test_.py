@@ -13,7 +13,7 @@ def test_end_to_end():
     assert output.read() == reference.read()
 
 def test_fibonacci_fn():
-    rank = int(rank)
+    rank = 10
     a, b = 0, 1
     for _ in range(rank-1):
         c = b + a
